@@ -1,0 +1,2 @@
+filename,file_size,file_extension,test_field
+test.txt,1024,.txt,test_value

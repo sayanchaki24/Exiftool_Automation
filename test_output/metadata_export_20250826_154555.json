@@ -1,0 +1,30 @@
+[
+  {
+    "filename": "sample.txt",
+    "file_path": "input_files\\sample.txt",
+    "file_size": 278,
+    "file_size_mb": 0.0,
+    "created_time": "2025-08-26T15:44:44.189720",
+    "modified_time": "2025-08-26T15:45:43.552461",
+    "accessed_time": "2025-08-26T15:45:44.069738",
+    "file_extension": ".txt",
+    "mime_type": "text/plain",
+    "magic_mime": "text/plain",
+    "magic_description": "ASCII text, with CRLF line terminators",
+    "extraction_timestamp": "2025-08-26T15:45:55.205349"
+  },
+  {
+    "filename": "test.txt",
+    "file_path": "input_files\\test.txt",
+    "file_size": 44,
+    "file_size_mb": 0.0,
+    "created_time": "2025-08-26T15:45:55.090555",
+    "modified_time": "2025-08-26T15:45:55.091055",
+    "accessed_time": "2025-08-26T15:45:55.178767",
+    "file_extension": ".txt",
+    "mime_type": "text/plain",
+    "magic_mime": "text/plain",
+    "magic_description": "ASCII text, with no line terminators",
+    "extraction_timestamp": "2025-08-26T15:45:55.212923"
+  }
+]

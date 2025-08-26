@@ -1,0 +1,21 @@
+
+METADATA EXTRACTION SUMMARY REPORT
+Generated: 2025-08-26 16:42:51
+
+FILES PROCESSED:
+- Total files: 5
+- Successful extractions: 5
+- Failed extractions: 0
+- Total size: 0.14 MB
+
+FILE TYPE DISTRIBUTION:
+- .jpeg: 1 files
+- .jpg: 1 files
+- .txt: 3 files
+
+AVAILABLE LIBRARIES:
+- PIL/Pillow: ✓
+- ExifRead: ✓
+- Mutagen: ✓
+- Hachoir: ✓
+- Python-magic: ✓

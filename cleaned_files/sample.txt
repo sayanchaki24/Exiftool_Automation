@@ -1,0 +1,10 @@
+This is a sample text file for testing metadata extraction.
+
+Created: 2025-08-26
+Purpose: Demonstrate file processing capabilities
+
+The metadata extractor will capture:
+- File size
+- Creation and modification dates
+- File type information
+- Basic file system metadata

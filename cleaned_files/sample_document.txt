@@ -1,0 +1,3 @@
+This is a sample document for metadata removal demonstration.
+Created for testing purposes.
+File may contain system metadata like creation time, modification time, etc.

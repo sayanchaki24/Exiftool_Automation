@@ -1,0 +1,10 @@
+2025-08-26 15:45:55,091 - INFO - Processing: input_files\test.txt
+2025-08-26 15:45:55,181 - INFO - JSON export completed: test_output\test_export.json
+2025-08-26 15:45:55,192 - INFO - CSV export completed: test_output\test_export.csv
+2025-08-26 15:45:55,194 - INFO - Starting metadata extraction process...
+2025-08-26 15:45:55,194 - INFO - Found 2 files to process
+2025-08-26 15:45:55,194 - INFO - Processing: input_files\sample.txt
+2025-08-26 15:45:55,205 - INFO - Processing: input_files\test.txt
+2025-08-26 15:45:55,258 - INFO - JSON export completed: test_output\metadata_export_20250826_154555.json
+2025-08-26 15:45:55,262 - INFO - CSV export completed: test_output\metadata_export_20250826_154555.csv
+2025-08-26 15:45:55,263 - INFO - Metadata extraction process completed!

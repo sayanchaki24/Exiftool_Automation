@@ -1,0 +1,10 @@
+2025-08-26 16:36:55,503 - INFO - Starting metadata removal process...
+2025-08-26 16:36:55,503 - INFO - Found 5 files to process
+2025-08-26 16:36:55,503 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\input_files\sample.txt
+2025-08-26 16:36:55,564 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\input_files\sample_document.txt
+2025-08-26 16:36:55,567 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\input_files\sample_image.jpg
+2025-08-26 16:36:55,595 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\input_files\SayanImage.jpeg
+2025-08-26 16:36:55,656 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\input_files\test.txt
+2025-08-26 16:36:55,667 - INFO - JSON report exported: removal_reports\metadata_removal_report_20250826_163655.json
+2025-08-26 16:36:55,676 - INFO - CSV report exported: removal_reports\metadata_removal_report_20250826_163655.csv
+2025-08-26 16:36:55,676 - INFO - Metadata removal process completed!

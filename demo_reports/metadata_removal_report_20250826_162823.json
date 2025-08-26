@@ -1,0 +1,110 @@
+{
+  "removal_summary": {
+    "total_files": 4,
+    "successfully_cleaned": 0,
+    "failed_cleaning": 0,
+    "no_metadata_found": 4,
+    "unsupported_format": 3
+  },
+  "processing_timestamp": "2025-08-26T16:28:23.441073",
+  "input_directory": "input_files",
+  "output_directory": "demo_cleaned",
+  "detailed_results": [
+    {
+      "filename": "sample.txt",
+      "original_path": "input_files\\sample.txt",
+      "file_size": 278,
+      "file_size_mb": 0.0,
+      "created_time": "2025-08-26T15:44:44.189720",
+      "modified_time": "2025-08-26T15:45:43.552461",
+      "file_extension": ".txt",
+      "mime_type": "text/plain",
+      "output_path": "demo_cleaned\\sample.txt",
+      "processing_time": "2025-08-26T16:28:23.399835",
+      "original_metadata": {},
+      "removal_result": {
+        "success": true,
+        "method": "copy",
+        "metadata_found": false,
+        "metadata_removed": false,
+        "note": "Unsupported format - file copied without modification"
+      },
+      "status": "no_metadata",
+      "output_size": 278,
+      "output_size_mb": 0.0,
+      "size_difference": 0
+    },
+    {
+      "filename": "sample_document.txt",
+      "original_path": "input_files\\sample_document.txt",
+      "file_size": 172,
+      "file_size_mb": 0.0,
+      "created_time": "2025-08-26T16:28:23.163937",
+      "modified_time": "2025-08-26T16:28:23.165684",
+      "file_extension": ".txt",
+      "mime_type": "text/plain",
+      "output_path": "demo_cleaned\\sample_document.txt",
+      "processing_time": "2025-08-26T16:28:23.404826",
+      "original_metadata": {},
+      "removal_result": {
+        "success": true,
+        "method": "copy",
+        "metadata_found": false,
+        "metadata_removed": false,
+        "note": "Unsupported format - file copied without modification"
+      },
+      "status": "no_metadata",
+      "output_size": 172,
+      "output_size_mb": 0.0,
+      "size_difference": 0
+    },
+    {
+      "filename": "sample_image.jpg",
+      "original_path": "input_files\\sample_image.jpg",
+      "file_size": 4280,
+      "file_size_mb": 0.0,
+      "created_time": "2025-08-26T16:28:23.337017",
+      "modified_time": "2025-08-26T16:28:23.337017",
+      "file_extension": ".jpg",
+      "mime_type": "image/jpeg",
+      "output_path": "demo_cleaned\\sample_image.jpg",
+      "processing_time": "2025-08-26T16:28:23.420017",
+      "original_metadata": {},
+      "removal_result": {
+        "success": true,
+        "method": "PIL",
+        "metadata_found": false,
+        "metadata_removed": true,
+        "error": null
+      },
+      "status": "no_metadata",
+      "output_size": 3578,
+      "output_size_mb": 0.0,
+      "size_difference": 702
+    },
+    {
+      "filename": "test.txt",
+      "original_path": "input_files\\test.txt",
+      "file_size": 44,
+      "file_size_mb": 0.0,
+      "created_time": "2025-08-26T15:45:55.090555",
+      "modified_time": "2025-08-26T15:45:55.091055",
+      "file_extension": ".txt",
+      "mime_type": "text/plain",
+      "output_path": "demo_cleaned\\test.txt",
+      "processing_time": "2025-08-26T16:28:23.429818",
+      "original_metadata": {},
+      "removal_result": {
+        "success": true,
+        "method": "copy",
+        "metadata_found": false,
+        "metadata_removed": false,
+        "note": "Unsupported format - file copied without modification"
+      },
+      "status": "no_metadata",
+      "output_size": 44,
+      "output_size_mb": 0.0,
+      "size_difference": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+2025-08-26 16:28:23,340 - INFO - Starting metadata removal process...
+2025-08-26 16:28:23,340 - INFO - Found 4 files to process
+2025-08-26 16:28:23,340 - INFO - Processing: input_files\sample.txt
+2025-08-26 16:28:23,404 - INFO - Processing: input_files\sample_document.txt
+2025-08-26 16:28:23,404 - INFO - Processing: input_files\sample_image.jpg
+2025-08-26 16:28:23,429 - INFO - Processing: input_files\test.txt
+2025-08-26 16:28:23,441 - INFO - JSON report exported: demo_reports\metadata_removal_report_20250826_162823.json
+2025-08-26 16:28:23,450 - INFO - CSV report exported: demo_reports\metadata_removal_report_20250826_162823.csv
+2025-08-26 16:28:23,450 - INFO - Metadata removal process completed!

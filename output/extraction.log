@@ -1,0 +1,324 @@
+2025-08-26 15:46:35,634 - INFO - Starting metadata extraction process...
+2025-08-26 15:46:35,635 - INFO - Found 2 files to process
+2025-08-26 15:46:35,635 - INFO - Processing: input_files\sample.txt
+2025-08-26 15:46:35,705 - INFO - Processing: input_files\test.txt
+2025-08-26 15:46:35,723 - INFO - JSON export completed: output\metadata_export_20250826_154635.json
+2025-08-26 15:46:35,732 - INFO - CSV export completed: output\metadata_export_20250826_154635.csv
+2025-08-26 15:46:35,733 - INFO - Metadata extraction process completed!
+2025-08-26 15:51:02,392 - INFO - Starting metadata extraction process...
+2025-08-26 15:51:02,392 - INFO - Found 3 files to process
+2025-08-26 15:51:02,392 - INFO - Processing: input_files\sample.txt
+2025-08-26 15:51:02,465 - INFO - Processing: input_files\SayanImage.jpeg
+2025-08-26 15:51:02,544 - INFO - Processing: input_files\test.txt
+2025-08-26 15:51:02,554 - INFO - JSON export completed: output\metadata_export_20250826_155102.json
+2025-08-26 15:51:02,569 - INFO - CSV export completed: output\metadata_export_20250826_155102.csv
+2025-08-26 15:51:02,569 - INFO - Metadata extraction process completed!
+2025-08-26 15:52:29,515 - INFO - Starting metadata extraction process...
+2025-08-26 15:52:29,515 - INFO - Found 128 files to process
+2025-08-26 15:52:29,515 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\desktop.ini
+2025-08-26 15:52:29,604 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (1).png
+2025-08-26 15:52:29,637 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,641 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (10).png
+2025-08-26 15:52:29,687 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,694 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (11).png
+2025-08-26 15:52:29,742 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,742 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (12).png
+2025-08-26 15:52:29,799 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,799 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (13).png
+2025-08-26 15:52:29,831 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,831 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (14).png
+2025-08-26 15:52:29,864 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,864 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (15).png
+2025-08-26 15:52:29,915 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,920 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (16).png
+2025-08-26 15:52:29,970 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:29,977 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (17).png
+2025-08-26 15:52:30,030 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,031 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (18).png
+2025-08-26 15:52:30,084 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,085 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (19).png
+2025-08-26 15:52:30,134 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,144 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (20).png
+2025-08-26 15:52:30,168 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,175 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (21).png
+2025-08-26 15:52:30,201 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,201 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (22).png
+2025-08-26 15:52:30,233 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,234 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (23).png
+2025-08-26 15:52:30,266 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,269 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (24).png
+2025-08-26 15:52:30,290 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,290 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (25).png
+2025-08-26 15:52:30,316 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,324 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (26).png
+2025-08-26 15:52:30,349 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,349 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (27).png
+2025-08-26 15:52:30,382 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,382 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (28).png
+2025-08-26 15:52:30,414 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,414 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (29).png
+2025-08-26 15:52:30,438 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,447 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (3).png
+2025-08-26 15:52:30,471 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,475 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (30).png
+2025-08-26 15:52:30,497 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,505 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (31).png
+2025-08-26 15:52:30,534 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,536 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (32).png
+2025-08-26 15:52:30,554 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,563 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (33).png
+2025-08-26 15:52:30,579 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,587 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (34).png
+2025-08-26 15:52:30,612 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,621 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (35).png
+2025-08-26 15:52:30,652 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,652 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (36).png
+2025-08-26 15:52:30,718 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,725 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (37).png
+2025-08-26 15:52:30,783 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,791 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (38).png
+2025-08-26 15:52:30,816 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,824 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (39).png
+2025-08-26 15:52:30,849 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,857 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (4).png
+2025-08-26 15:52:30,866 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,873 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (40).png
+2025-08-26 15:52:30,899 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,903 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (41).png
+2025-08-26 15:52:30,925 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,931 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (42).png
+2025-08-26 15:52:30,965 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:30,972 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (43).png
+2025-08-26 15:52:31,000 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,000 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (44).png
+2025-08-26 15:52:31,031 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,037 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (45).png
+2025-08-26 15:52:31,061 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,061 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (46).png
+2025-08-26 15:52:31,087 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,093 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (47).png
+2025-08-26 15:52:31,125 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,129 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (48).png
+2025-08-26 15:52:31,151 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,158 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (49).png
+2025-08-26 15:52:31,183 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,183 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (5).png
+2025-08-26 15:52:31,216 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,219 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (50).png
+2025-08-26 15:52:31,240 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,248 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (51).png
+2025-08-26 15:52:31,297 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,297 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (52).png
+2025-08-26 15:52:31,346 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,356 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (53).png
+2025-08-26 15:52:31,378 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,378 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (54).png
+2025-08-26 15:52:31,417 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,417 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (55).png
+2025-08-26 15:52:31,446 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,449 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (56).png
+2025-08-26 15:52:31,475 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,479 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (58).png
+2025-08-26 15:52:31,504 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,504 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (59).png
+2025-08-26 15:52:31,529 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,529 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (6).png
+2025-08-26 15:52:31,562 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,570 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (60).png
+2025-08-26 15:52:31,594 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,594 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (61).png
+2025-08-26 15:52:31,624 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,626 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (62).png
+2025-08-26 15:52:31,677 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,686 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (63).png
+2025-08-26 15:52:31,735 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,747 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (64).png
+2025-08-26 15:52:31,809 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,817 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (65).png
+2025-08-26 15:52:31,842 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,842 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (66).png
+2025-08-26 15:52:31,876 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,878 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (67).png
+2025-08-26 15:52:31,907 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,907 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (68).png
+2025-08-26 15:52:31,931 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,939 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (69).png
+2025-08-26 15:52:31,971 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:31,974 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (7).png
+2025-08-26 15:52:32,000 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,002 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (70).png
+2025-08-26 15:52:32,024 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,026 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (71).png
+2025-08-26 15:52:32,047 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,047 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (72).png
+2025-08-26 15:52:32,076 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,079 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (73).png
+2025-08-26 15:52:32,088 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,088 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (74).png
+2025-08-26 15:52:32,112 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,121 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (75).png
+2025-08-26 15:52:32,146 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,147 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (76).png
+2025-08-26 15:52:32,170 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,176 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (77).png
+2025-08-26 15:52:32,203 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,203 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (78).png
+2025-08-26 15:52:32,228 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,228 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (79).png
+2025-08-26 15:52:32,253 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,261 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (8).png
+2025-08-26 15:52:32,289 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,289 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (80).png
+2025-08-26 15:52:32,311 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,320 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (81).png
+2025-08-26 15:52:32,344 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,344 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (82).png
+2025-08-26 15:52:32,374 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,377 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (83).png
+2025-08-26 15:52:32,409 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,409 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (84).png
+2025-08-26 15:52:32,451 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,451 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (85).png
+2025-08-26 15:52:32,483 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,493 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (86).png
+2025-08-26 15:52:32,517 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,525 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (87).png
+2025-08-26 15:52:32,557 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,557 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (88).png
+2025-08-26 15:52:32,589 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,597 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (9).png
+2025-08-26 15:52:32,647 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,655 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (90).png
+2025-08-26 15:52:32,664 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,664 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (91).png
+2025-08-26 15:52:32,677 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,680 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (92).png
+2025-08-26 15:52:32,691 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,693 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (93).png
+2025-08-26 15:52:32,704 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,704 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (94).png
+2025-08-26 15:52:32,719 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,721 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (95).png
+2025-08-26 15:52:32,730 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,730 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (96).png
+2025-08-26 15:52:32,746 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,746 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (97).png
+2025-08-26 15:52:32,756 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,756 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (98).png
+2025-08-26 15:52:32,779 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,785 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot (99).png
+2025-08-26 15:52:32,803 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,803 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-06-20 100212.png
+2025-08-26 15:52:32,815 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,815 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-06-20 100219.png
+2025-08-26 15:52:32,822 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,825 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-06-21 212832.png
+2025-08-26 15:52:32,827 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,827 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-06-21 213358.png
+2025-08-26 15:52:32,843 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,852 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-06-22 090415.png
+2025-08-26 15:52:32,853 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,860 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-06-26 130956.png
+2025-08-26 15:52:32,869 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,871 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-07-22 095202.png
+2025-08-26 15:52:32,876 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,877 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-07-30 103132.png
+2025-08-26 15:52:32,881 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,881 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-07-30 103307.png
+2025-08-26 15:52:32,893 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,893 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-07-30 103700.png
+2025-08-26 15:52:32,893 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,893 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-07-30 103805.png
+2025-08-26 15:52:32,904 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,907 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-07-30 103851.png
+2025-08-26 15:52:32,913 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,913 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-07-31 132408.png
+2025-08-26 15:52:32,917 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,917 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-03 003800.png
+2025-08-26 15:52:32,933 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,933 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-12 182510.png
+2025-08-26 15:52:32,950 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,950 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-12 182538.png
+2025-08-26 15:52:32,966 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,966 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-17 202656.png
+2025-08-26 15:52:32,970 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,970 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-17 202716.png
+2025-08-26 15:52:32,975 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:32,975 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-18 022946.png
+2025-08-26 15:52:33,016 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,016 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-18 023738.png
+2025-08-26 15:52:33,058 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,058 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-18 024403.png
+2025-08-26 15:52:33,107 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,111 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-18 030701.png
+2025-08-26 15:52:33,152 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,157 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-18 213514.png
+2025-08-26 15:52:33,157 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,157 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-18 214101.png
+2025-08-26 15:52:33,208 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,208 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-21 124239.png
+2025-08-26 15:52:33,215 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,215 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-21 124317.png
+2025-08-26 15:52:33,224 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,224 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-21 140829.png
+2025-08-26 15:52:33,231 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,231 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-21 195104.png
+2025-08-26 15:52:33,231 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,231 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-22 200459.png
+2025-08-26 15:52:33,240 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,240 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-22 210505.png
+2025-08-26 15:52:33,247 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,247 - INFO - Processing: C:\Users\sayan\OneDrive\Pictures\Screenshots\Screenshot 2025-08-23 202824.png
+2025-08-26 15:52:33,255 - WARNING - PNG file does not have exif data.
+2025-08-26 15:52:33,271 - INFO - JSON export completed: output\metadata_export_20250826_155233.json
+2025-08-26 15:52:33,280 - INFO - CSV export completed: output\metadata_export_20250826_155233.csv
+2025-08-26 15:52:33,280 - INFO - Metadata extraction process completed!
+2025-08-26 15:58:15,402 - INFO - Starting metadata extraction process...
+2025-08-26 15:58:15,410 - INFO - Found 14 files to process
+2025-08-26 15:58:15,410 - INFO - Processing: C:\Users\sayan\Videos\2025-02-24 20-32-28.mkv
+2025-08-26 15:58:15,477 - INFO - Processing: C:\Users\sayan\Videos\2025-02-27 08-26-49.mkv
+2025-08-26 15:58:15,509 - INFO - Processing: C:\Users\sayan\Videos\2025-05-18 12-15-54.mp4
+2025-08-26 15:58:15,533 - INFO - Processing: C:\Users\sayan\Videos\2025-05-18 19-53-38.mkv
+2025-08-26 15:58:15,557 - INFO - Processing: C:\Users\sayan\Videos\2025-05-18 19-53-38.mp4
+2025-08-26 15:58:15,575 - INFO - Processing: C:\Users\sayan\Videos\2025-05-19 14-41-30.mkv
+2025-08-26 15:58:15,607 - INFO - Processing: C:\Users\sayan\Videos\2025-05-19 14-41-30.mp4
+2025-08-26 15:58:15,627 - INFO - Processing: C:\Users\sayan\Videos\Android Studio.mkv
+2025-08-26 15:58:15,634 - INFO - Processing: C:\Users\sayan\Videos\desktop.ini
+2025-08-26 15:58:15,648 - INFO - Processing: C:\Users\sayan\Videos\Adobe Premiere Pro Auto-Save\lol--eb35a102-6104-942d-e5cd-8050cf59ac69-2024-09-08_15-51-49.prproj
+2025-08-26 15:58:15,667 - INFO - Processing: C:\Users\sayan\Videos\Adobe Premiere Pro Auto-Save\lol--eb35a102-6104-942d-e5cd-8050cf59ac69-2024-09-08_16-46-58.prproj
+2025-08-26 15:58:15,681 - INFO - Processing: C:\Users\sayan\Videos\Adobe Premiere Pro Auto-Save\lol--eb35a102-6104-942d-e5cd-8050cf59ac69-2024-09-08_16-52-58.prproj
+2025-08-26 15:58:15,708 - INFO - Processing: C:\Users\sayan\Videos\Adobe Premiere Pro Auto-Save\lol--eb35a102-6104-942d-e5cd-8050cf59ac69-2024-09-08_16-58-58.prproj
+2025-08-26 15:58:15,724 - INFO - Processing: C:\Users\sayan\Videos\Captures\desktop.ini
+2025-08-26 15:58:15,739 - INFO - JSON export completed: output\metadata_export_20250826_155815.json
+2025-08-26 15:58:15,755 - INFO - CSV export completed: output\metadata_export_20250826_155815.csv
+2025-08-26 15:58:15,755 - INFO - Metadata extraction process completed!
+2025-08-26 16:37:13,854 - INFO - Starting metadata extraction process...
+2025-08-26 16:37:13,858 - INFO - Found 5 files to process
+2025-08-26 16:37:13,858 - INFO - Processing: input_files\sample.txt
+2025-08-26 16:37:13,925 - INFO - Processing: input_files\sample_document.txt
+2025-08-26 16:37:13,936 - INFO - Processing: input_files\sample_image.jpg
+2025-08-26 16:37:13,963 - INFO - Processing: input_files\SayanImage.jpeg
+2025-08-26 16:37:13,974 - INFO - Processing: input_files\test.txt
+2025-08-26 16:37:13,988 - INFO - JSON export completed: output\metadata_export_20250826_163713.json
+2025-08-26 16:37:13,998 - INFO - CSV export completed: output\metadata_export_20250826_163713.csv
+2025-08-26 16:37:14,000 - INFO - Metadata extraction process completed!
+2025-08-26 16:38:32,138 - INFO - Starting metadata extraction process...
+2025-08-26 16:38:32,138 - INFO - Found 5 files to process
+2025-08-26 16:38:32,138 - INFO - Processing: input_files\sample.txt
+2025-08-26 16:38:32,194 - INFO - Processing: input_files\sample_document.txt
+2025-08-26 16:38:32,204 - INFO - Processing: input_files\sample_image.jpg
+2025-08-26 16:38:32,234 - INFO - Processing: input_files\SayanImage.jpeg
+2025-08-26 16:38:32,244 - INFO - Processing: input_files\test.txt
+2025-08-26 16:38:32,261 - INFO - JSON export completed: output\metadata_export_20250826_163832.json
+2025-08-26 16:38:32,267 - INFO - CSV export completed: output\metadata_export_20250826_163832.csv
+2025-08-26 16:38:32,267 - INFO - Metadata extraction process completed!
+2025-08-26 16:42:51,120 - INFO - Starting metadata extraction process...
+2025-08-26 16:42:51,123 - INFO - Found 5 files to process
+2025-08-26 16:42:51,123 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\cleaned_files\sample.txt
+2025-08-26 16:42:51,195 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\cleaned_files\sample_document.txt
+2025-08-26 16:42:51,198 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\cleaned_files\sample_image.jpg
+2025-08-26 16:42:51,232 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\cleaned_files\SayanImage.jpeg
+2025-08-26 16:42:51,239 - INFO - Processing: C:\GCU\Project\Exiftool_Automation\cleaned_files\test.txt
+2025-08-26 16:42:51,255 - INFO - JSON export completed: output\metadata_export_20250826_164251.json
+2025-08-26 16:42:51,265 - INFO - CSV export completed: output\metadata_export_20250826_164251.csv
+2025-08-26 16:42:51,266 - INFO - Metadata extraction process completed!
